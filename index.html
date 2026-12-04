@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="以考選部 113、114 年建築師試題練習，提供正式考試計時、測驗題評分與考後檢討。">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>建築師模擬考｜第五堂課</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="exam-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#home" aria-label="建築師模擬考首頁">
+        <span class="brand-mark" aria-hidden="true"><i></i><b></b><em></em></span>
+        <span>建築師模擬考</span>
+      </a>
+      <nav aria-label="主要導覽">
+        <a href="#home" data-nav="home">選擇考卷</a>
+        <a href="#records" data-nav="records">作答紀錄</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell main" tabindex="-1">
+    <div id="app"></div>
+    <noscript>請開啟瀏覽器的 JavaScript 以使用模擬考。</noscript>
+  </main>
+  <footer class="shell footer">
+    <span>第五堂課 · 建築師高考練習</span>
+    <div>考選部試題來源
+      <a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=113190&amp;y=2024" target="_blank" rel="noopener">113 年</a>
+      <a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=114180&amp;y=2025" target="_blank" rel="noopener">114 年</a>
+    </div>
+  </footer>
+  <dialog id="confirmation" aria-labelledby="dialog-title">
+    <form method="dialog">
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-detail"></p>
+      <div class="dialog-buttons">
+        <button class="button secondary" value="cancel" autofocus>取消</button>
+        <button class="button primary" id="dialog-submit" value="confirm"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
